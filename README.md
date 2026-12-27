@@ -33,7 +33,3 @@ Hi, I'm **Fábio Henrique**, a **Software Engineering Specialist @ Grupo Boticá
 ![OpenTelemetry](https://img.shields.io/badge/opentelemetry-%23000000.svg?style=for-the-badge&logo=opentelemetry&logoColor=white)
 ![New Relic](https://img.shields.io/badge/New%20Relic-1CE783?style=for-the-badge&logo=newrelic&logoColor=black)
 ![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?style=for-the-badge&logo=sonarcloud&logoColor=white)
-
-## GitHub Activity
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=fbiohenrique1&theme=github-compact)
